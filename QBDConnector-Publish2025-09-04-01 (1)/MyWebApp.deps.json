@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "MyWebApp/1.0.0": {
+        "dependencies": {
+          "Interop.QBXMLRP2Lib": "1.0.132.8310"
+        },
+        "runtime": {
+          "MyWebApp.dll": {}
+        }
+      },
+      "Interop.QBXMLRP2Lib/1.0.132.8310": {
+        "runtime": {
+          "Interop.QBXMLRP2Lib.dll": {
+            "assemblyVersion": "1.0.132.8310",
+            "fileVersion": "1.0.132.8310"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MyWebApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Interop.QBXMLRP2Lib/1.0.132.8310": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
